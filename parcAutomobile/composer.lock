@@ -2731,16 +2731,16 @@
         },
         {
             "name": "symfony/form",
-            "version": "v7.4.25",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/form.git",
-                "reference": "ef896d2b22165f64b84e2912cc39d350ea97b910"
+                "reference": "60fcd770ce6ffbc328625f179b79dc04c714e2ec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/form/zipball/ef896d2b22165f64b84e2912cc39d350ea97b910",
-                "reference": "ef896d2b22165f64b84e2912cc39d350ea97b910",
+                "url": "https://api.github.com/repos/symfony/form/zipball/60fcd770ce6ffbc328625f179b79dc04c714e2ec",
+                "reference": "60fcd770ce6ffbc328625f179b79dc04c714e2ec",
                 "shasum": ""
             },
             "require": {
@@ -2810,7 +2810,7 @@
             "description": "Allows to easily create, process and reuse HTML forms",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/form/tree/v7.4.25"
+                "source": "https://github.com/symfony/form/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -2830,7 +2830,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-25T12:48:49+00:00"
+            "time": "2026-12-10T11:30:37+00:00"
         },
         {
             "name": "symfony/framework-bundle",

@@ -3,10 +3,21 @@
 {% block body %}
 <div class="container-fluid">
     <div class="row justify-content-center">
-        <divclass="col-10 text-primary">
-            <h1 class="text-center text-primary mt-4 pt-4 display-1 fw-bold">VEHICULE</h1>
+        <div class="col-10 text-primary">
+            <h1 class="text-center text-primary mt-4 pt-4 display-1 fw-bold">Ajouter un véhicule</h1>
+            {% for message in app.flashes('notice') %}
+                <div class="alert alert-success text-center flash-message fade show">{{ message }}</div>
+            {% endfor %}
             {{form(form)}}
         </div>
-    </div>    
+    </div>
 </div>
+<script>
+    setTimeout(function () {
+        document.querySelectorAll('.flash-message').forEach(function (banderole) {
+            banderole.classList.remove('show');
+            setTimeout(function () { banderole.remove(); }, 500);
+        });
+    }, 3000);
+</script>
 {% endblock %}
