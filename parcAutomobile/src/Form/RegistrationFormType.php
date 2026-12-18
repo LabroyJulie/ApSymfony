@@ -12,6 +12,8 @@ use Symfony\Component\Validator\Constraints\IsTrue;
 use Symfony\Component\Validator\Constraints\Length;
 use Symfony\Component\Validator\Constraints\NotBlank;
 use Symfony\Component\Form\Extension\Core\Type\EmailType;
+use Symfony\Component\Form\Extension\Core\Type\TextType;
+use Symfony\Component\Form\Extension\Core\Type\TelType;
 
 class RegistrationFormType extends AbstractType
 {
@@ -27,6 +29,22 @@ class RegistrationFormType extends AbstractType
                         message: 'You should agree to our terms.',
                     ),
                 ],
+            ])
+            ->add('nom', TextType::class, [
+                'attr' => ['class' => 'form-control'],
+                'label_attr' => ['class' => 'fw-bold'],
+            ])
+            ->add('prenom', TextType::class, [
+                'attr' => ['class' => 'form-control'],
+                'label_attr' => ['class' => 'fw-bold'],
+            ])
+            ->add('numTelephone', TelType::class, [
+                'label' => 'Numéro de téléphone',
+                'attr' => [
+                    'class' => 'form-control',
+                    'placeholder' => 'Ex : 0612345678',
+                ],
+                'label_attr' => ['class' => 'fw-bold'],
             ])
             ->add('plainPassword', PasswordType::class, [
                                 // instead of being set onto the object directly,
